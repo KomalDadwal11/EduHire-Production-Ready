@@ -1,0 +1,30 @@
+# Robots.txt for EduHirePro
+# https://www.robotstxt.org/robotstxt.html
+
+User-agent: *
+Allow: /
+
+# Allow all search engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Disallow private/authenticated areas
+Disallow: /admin/*
+Disallow: /recruiter/dashboard/*
+Disallow: /recruiter/messages/*
+Disallow: /recruiter/payment/*
+Disallow: /educator/dashboard/*
+Disallow: /educator/messages/*
+Disallow: /educator/earnings/*
+Disallow: /api/*
+
+# Allow public pages
+Allow: /jobs/*
+Allow: /login
+Allow: /signup
+
+# Sitemap location
+Sitemap: https://eduhirepro.com/sitemap.xml
